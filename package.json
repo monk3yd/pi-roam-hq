@@ -6,6 +6,10 @@
 		"pi-roam-plugin"
 	],
 	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/monk3yd/pi-roam-hq.git"
+	},
 	"type": "module",
 	"exports": {
 		"./contract": "./contract.ts"
