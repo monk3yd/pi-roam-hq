@@ -1,0 +1,8 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "monk3yd.hq",
+	"version": "0.1.0",
+	"title": "HQ",
+	"description": "Command center dashboard to visualize, control, configure, and loop across Pi Roam plugins (Tasks, Routines, Feed, Calendar, and pinned Things).",
+	"icon": "apps"
+}
